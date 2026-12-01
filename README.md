@@ -13,6 +13,22 @@ npm run dev
 
 Then open http://127.0.0.1:5173.
 
+## Run the production build
+
+```
+npm run build
+npm start
+```
+
+Then open http://127.0.0.1:3000.
+
+## Environments
+
+| Environment | Branch    | How it is deployed                    |
+| ----------- | --------- | ------------------------------------- |
+| QA          | `develop` | Automatically, by `Deploy QA` actions |
+| Production  | `main`    | Not set up yet                        |
+
 ## Layout
 
 | Path                 | Content                                          |
@@ -22,7 +38,9 @@ Then open http://127.0.0.1:5173.
 | `client/src/game/`   | Game engine and the running game                 |
 | `client/src/render/` | Canvas drawing                                   |
 | `client/src/ui/`     | Menu screens and keyboard input                  |
-| `tests/`             | Unit and end-to-end tests                        |
+| `server/`            | Node server: serves the game, health and version |
+| `.railway/`          | Railway infrastructure definition                |
+| `tests/`             | Unit, integration, end-to-end and smoke tests    |
 
 The original single-file game is kept under the tag `v0-original`.
 

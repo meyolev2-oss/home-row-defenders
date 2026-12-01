@@ -4,7 +4,8 @@ on:
   pull_request:
     branches: [main, develop]
   push:
-    branches: [main, develop]
+    # Pushes to develop run these checks through the QA deployment workflow.
+    branches: [main]
   # Lets the deployment workflows run the same checks before deploying.
   workflow_call:
 

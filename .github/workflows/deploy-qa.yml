@@ -1,0 +1,55 @@
+name: Deploy QA
+
+on:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time; a newer push waits instead of interrupting a running one.
+concurrency:
+  group: deploy-qa
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    needs: ci
+    # A manual run from another branch must not reach QA.
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    environment:
+      name: qa
+      url: ${{ vars.APP_URL }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Record the deployed commit
+        run: printf '{"commit":"%s"}\n' "$GITHUB_SHA" > server/build-info.json
+      - name: Install the Railway CLI
+        run: npm install --global @railway/cli@5.77.1
+      - name: Deploy
+        env:
+          # A project token that is valid for the QA environment only.
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: railway up --ci --service web
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Smoke test
+        env:
+          SMOKE_URL: ${{ vars.APP_URL }}
+          EXPECTED_COMMIT: ${{ github.sha }}
+        run: npm run test:smoke
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: smoke-report
+          path: test-results/
+          retention-days: 7
