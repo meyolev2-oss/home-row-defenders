@@ -1,0 +1,19 @@
+# Offline installer (kept locally, not part of the product repo)
+Home-Row-Defenders-Installer/
+*.zip
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.claude/
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
