@@ -1,0 +1,30 @@
+# Local git hooks: fast feedback before code leaves the machine.
+# They can be skipped, so the real gate is CI plus the branch rulesets on GitHub.
+pre-commit:
+  piped: true
+  jobs:
+    - name: secrets
+      run: node scripts/check-secrets.js
+    - name: lint
+      glob: '*.{js,mjs}'
+      run: npx eslint {staged_files}
+    - name: format
+      run: npx prettier --check --ignore-unknown {staged_files}
+
+commit-msg:
+  jobs:
+    - name: conventional-commit
+      run: node scripts/check-commit-message.js {1}
+
+pre-push:
+  piped: true
+  jobs:
+    - name: protected-branches
+      run: node scripts/guard-push.js
+      use_stdin: true
+    - name: lint
+      run: npm run lint
+    - name: format
+      run: npm run format:check
+    - name: tests
+      run: npm run test:e2e:local

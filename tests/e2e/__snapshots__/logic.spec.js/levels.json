@@ -1,0 +1,677 @@
+[
+ {
+  "id": "g0-0",
+  "title": "f j · drill",
+  "type": "drill",
+  "stage": 0,
+  "allowed": "fj",
+  "courseTarget": 15,
+  "target": 15
+ },
+ {
+  "id": "g0-1",
+  "title": "f j · mixed",
+  "type": "fake",
+  "stage": 0,
+  "allowed": "fj",
+  "courseTarget": 16,
+  "target": 15
+ },
+ {
+  "id": "g0-2",
+  "title": "d k · drill",
+  "type": "drill",
+  "stage": 0,
+  "allowed": "fjdk",
+  "courseTarget": 17,
+  "target": 16
+ },
+ {
+  "id": "g0-3",
+  "title": "d k · mixed",
+  "type": "fake",
+  "stage": 0,
+  "allowed": "fjdk",
+  "courseTarget": 18,
+  "target": 16
+ },
+ {
+  "id": "g0-4",
+  "title": "s l · drill",
+  "type": "drill",
+  "stage": 0,
+  "allowed": "fjdksl",
+  "courseTarget": 19,
+  "target": 17
+ },
+ {
+  "id": "g0-5",
+  "title": "s l · mixed",
+  "type": "fake",
+  "stage": 0,
+  "allowed": "fjdksl",
+  "courseTarget": 19,
+  "target": 17
+ },
+ {
+  "id": "g0-6",
+  "title": "a ; · drill",
+  "type": "drill",
+  "stage": 0,
+  "allowed": "fjdksla;",
+  "courseTarget": 20,
+  "target": 18
+ },
+ {
+  "id": "g0-7",
+  "title": "a ; · mixed",
+  "type": "fake",
+  "stage": 0,
+  "allowed": "fjdksla;",
+  "courseTarget": 21,
+  "target": 18
+ },
+ {
+  "id": "g0-8",
+  "title": "g h · drill",
+  "type": "drill",
+  "stage": 0,
+  "allowed": "fjdksla;gh",
+  "courseTarget": 22,
+  "target": 19
+ },
+ {
+  "id": "g0-9",
+  "title": "g h · mixed",
+  "type": "fake",
+  "stage": 0,
+  "allowed": "fjdksla;gh",
+  "courseTarget": 23,
+  "target": 19
+ },
+ {
+  "id": "g0-10",
+  "title": "Word wave",
+  "type": "words",
+  "stage": 0,
+  "allowed": "fjdksla;gh",
+  "courseTarget": 24,
+  "target": 19
+ },
+ {
+  "id": "g0-11",
+  "title": "Finger training",
+  "type": "fingers",
+  "stage": 0,
+  "allowed": "fjdksla;gh",
+  "courseTarget": 25,
+  "target": 20
+ },
+ {
+  "id": "g0-12",
+  "title": "Boss: Verdant Moon guardian",
+  "type": "boss",
+  "stage": 0,
+  "allowed": "fjdksla;gh",
+  "courseTarget": 26,
+  "target": 20
+ },
+ {
+  "id": "g1-0",
+  "title": "r u · drill",
+  "type": "drill",
+  "stage": 1,
+  "allowed": "fjdksla;ghru",
+  "courseTarget": 26,
+  "target": 21
+ },
+ {
+  "id": "g1-1",
+  "title": "r u · mixed",
+  "type": "fake",
+  "stage": 1,
+  "allowed": "fjdksla;ghru",
+  "courseTarget": 27,
+  "target": 21
+ },
+ {
+  "id": "g1-2",
+  "title": "e i · drill",
+  "type": "drill",
+  "stage": 1,
+  "allowed": "fjdksla;ghruei",
+  "courseTarget": 28,
+  "target": 22
+ },
+ {
+  "id": "g1-3",
+  "title": "e i · mixed",
+  "type": "fake",
+  "stage": 1,
+  "allowed": "fjdksla;ghruei",
+  "courseTarget": 29,
+  "target": 22
+ },
+ {
+  "id": "g1-4",
+  "title": "w o · drill",
+  "type": "drill",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwo",
+  "courseTarget": 30,
+  "target": 22
+ },
+ {
+  "id": "g1-5",
+  "title": "w o · mixed",
+  "type": "fake",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwo",
+  "courseTarget": 31,
+  "target": 23
+ },
+ {
+  "id": "g1-6",
+  "title": "q p · drill",
+  "type": "drill",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqp",
+  "courseTarget": 32,
+  "target": 23
+ },
+ {
+  "id": "g1-7",
+  "title": "q p · mixed",
+  "type": "fake",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqp",
+  "courseTarget": 33,
+  "target": 24
+ },
+ {
+  "id": "g1-8",
+  "title": "t y · drill",
+  "type": "drill",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqpty",
+  "courseTarget": 33,
+  "target": 24
+ },
+ {
+  "id": "g1-9",
+  "title": "t y · mixed",
+  "type": "fake",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqpty",
+  "courseTarget": 34,
+  "target": 25
+ },
+ {
+  "id": "g1-10",
+  "title": "Word wave",
+  "type": "words",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqpty",
+  "courseTarget": 35,
+  "target": 25
+ },
+ {
+  "id": "g1-11",
+  "title": "Finger training",
+  "type": "fingers",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqpty",
+  "courseTarget": 36,
+  "target": 26
+ },
+ {
+  "id": "g1-12",
+  "title": "Boss: Glacier Ring guardian",
+  "type": "boss",
+  "stage": 1,
+  "allowed": "fjdksla;ghrueiwoqpty",
+  "courseTarget": 37,
+  "target": 26
+ },
+ {
+  "id": "g2-0",
+  "title": "v m · drill",
+  "type": "drill",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvm",
+  "courseTarget": 38,
+  "target": 26
+ },
+ {
+  "id": "g2-1",
+  "title": "v m · mixed",
+  "type": "fake",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvm",
+  "courseTarget": 39,
+  "target": 27
+ },
+ {
+  "id": "g2-2",
+  "title": "c , · drill",
+  "type": "drill",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,",
+  "courseTarget": 40,
+  "target": 27
+ },
+ {
+  "id": "g2-3",
+  "title": "c , · mixed",
+  "type": "fake",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,",
+  "courseTarget": 40,
+  "target": 28
+ },
+ {
+  "id": "g2-4",
+  "title": "x . · drill",
+  "type": "drill",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.",
+  "courseTarget": 41,
+  "target": 28
+ },
+ {
+  "id": "g2-5",
+  "title": "x . · mixed",
+  "type": "fake",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.",
+  "courseTarget": 42,
+  "target": 29
+ },
+ {
+  "id": "g2-6",
+  "title": "z / · drill",
+  "type": "drill",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/",
+  "courseTarget": 43,
+  "target": 29
+ },
+ {
+  "id": "g2-7",
+  "title": "z / · mixed",
+  "type": "fake",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/",
+  "courseTarget": 44,
+  "target": 30
+ },
+ {
+  "id": "g2-8",
+  "title": "b n · drill",
+  "type": "drill",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn",
+  "courseTarget": 45,
+  "target": 30
+ },
+ {
+  "id": "g2-9",
+  "title": "b n · mixed",
+  "type": "fake",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn",
+  "courseTarget": 46,
+  "target": 30
+ },
+ {
+  "id": "g2-10",
+  "title": "Word wave",
+  "type": "words",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn",
+  "courseTarget": 47,
+  "target": 31
+ },
+ {
+  "id": "g2-11",
+  "title": "Finger training",
+  "type": "fingers",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn",
+  "courseTarget": 48,
+  "target": 31
+ },
+ {
+  "id": "g2-12",
+  "title": "Boss: Nebula Gate guardian",
+  "type": "boss",
+  "stage": 2,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn",
+  "courseTarget": 48,
+  "target": 32
+ },
+ {
+  "id": "g3-0",
+  "title": "4 7 · drill",
+  "type": "drill",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn47",
+  "courseTarget": 49,
+  "target": 32
+ },
+ {
+  "id": "g3-1",
+  "title": "4 7 · mixed",
+  "type": "fake",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn47",
+  "courseTarget": 50,
+  "target": 33
+ },
+ {
+  "id": "g3-2",
+  "title": "3 8 · drill",
+  "type": "drill",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738",
+  "courseTarget": 51,
+  "target": 33
+ },
+ {
+  "id": "g3-3",
+  "title": "3 8 · mixed",
+  "type": "fake",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738",
+  "courseTarget": 52,
+  "target": 33
+ },
+ {
+  "id": "g3-4",
+  "title": "2 9 · drill",
+  "type": "drill",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn473829",
+  "courseTarget": 53,
+  "target": 34
+ },
+ {
+  "id": "g3-5",
+  "title": "2 9 · mixed",
+  "type": "fake",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn473829",
+  "courseTarget": 54,
+  "target": 34
+ },
+ {
+  "id": "g3-6",
+  "title": "1 0 · drill",
+  "type": "drill",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn47382910",
+  "courseTarget": 55,
+  "target": 35
+ },
+ {
+  "id": "g3-7",
+  "title": "1 0 · mixed",
+  "type": "fake",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn47382910",
+  "courseTarget": 55,
+  "target": 35
+ },
+ {
+  "id": "g3-8",
+  "title": "5 6 · drill",
+  "type": "drill",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056",
+  "courseTarget": 56,
+  "target": 36
+ },
+ {
+  "id": "g3-9",
+  "title": "5 6 · mixed",
+  "type": "fake",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056",
+  "courseTarget": 57,
+  "target": 36
+ },
+ {
+  "id": "g3-10",
+  "title": "Finger training",
+  "type": "fingers",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056",
+  "courseTarget": 58,
+  "target": 37
+ },
+ {
+  "id": "g3-11",
+  "title": "Boss: Ember Belt guardian",
+  "type": "boss",
+  "stage": 3,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056",
+  "courseTarget": 59,
+  "target": 37
+ },
+ {
+  "id": "g4-0",
+  "title": "Capitals A-L · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKL",
+  "courseTarget": 60,
+  "target": 37
+ },
+ {
+  "id": "g4-1",
+  "title": "Capitals A-L · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKL",
+  "courseTarget": 61,
+  "target": 38
+ },
+ {
+  "id": "g4-2",
+  "title": "Capitals Q-P · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOP",
+  "courseTarget": 62,
+  "target": 38
+ },
+ {
+  "id": "g4-3",
+  "title": "Capitals Q-P · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOP",
+  "courseTarget": 62,
+  "target": 39
+ },
+ {
+  "id": "g4-4",
+  "title": "Capitals Z-M · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM",
+  "courseTarget": 63,
+  "target": 39
+ },
+ {
+  "id": "g4-5",
+  "title": "Capitals Z-M · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM",
+  "courseTarget": 64,
+  "target": 40
+ },
+ {
+  "id": "g4-6",
+  "title": "' \" · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\"",
+  "courseTarget": 65,
+  "target": 40
+ },
+ {
+  "id": "g4-7",
+  "title": "' \" · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\"",
+  "courseTarget": 66,
+  "target": 41
+ },
+ {
+  "id": "g4-8",
+  "title": ": ? ! · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!",
+  "courseTarget": 67,
+  "target": 41
+ },
+ {
+  "id": "g4-9",
+  "title": ": ? ! · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!",
+  "courseTarget": 68,
+  "target": 41
+ },
+ {
+  "id": "g4-10",
+  "title": "( ) · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()",
+  "courseTarget": 69,
+  "target": 42
+ },
+ {
+  "id": "g4-11",
+  "title": "( ) · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()",
+  "courseTarget": 69,
+  "target": 42
+ },
+ {
+  "id": "g4-12",
+  "title": "[ ] { } · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}",
+  "courseTarget": 70,
+  "target": 43
+ },
+ {
+  "id": "g4-13",
+  "title": "[ ] { } · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}",
+  "courseTarget": 71,
+  "target": 43
+ },
+ {
+  "id": "g4-14",
+  "title": "- _ = + · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+",
+  "courseTarget": 72,
+  "target": 44
+ },
+ {
+  "id": "g4-15",
+  "title": "- _ = + · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+",
+  "courseTarget": 73,
+  "target": 44
+ },
+ {
+  "id": "g4-16",
+  "title": "\\ | ~ ` · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`",
+  "courseTarget": 74,
+  "target": 44
+ },
+ {
+  "id": "g4-17",
+  "title": "\\ | ~ ` · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`",
+  "courseTarget": 75,
+  "target": 45
+ },
+ {
+  "id": "g4-18",
+  "title": "< > @ # · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#",
+  "courseTarget": 76,
+  "target": 45
+ },
+ {
+  "id": "g4-19",
+  "title": "< > @ # · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#",
+  "courseTarget": 76,
+  "target": 46
+ },
+ {
+  "id": "g4-20",
+  "title": "$ % ^ & * · drill",
+  "type": "drill",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#$%^&*",
+  "courseTarget": 77,
+  "target": 46
+ },
+ {
+  "id": "g4-21",
+  "title": "$ % ^ & * · mixed",
+  "type": "fake",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#$%^&*",
+  "courseTarget": 78,
+  "target": 47
+ },
+ {
+  "id": "g4-22",
+  "title": "Finger training",
+  "type": "fingers",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#$%^&*",
+  "courseTarget": 79,
+  "target": 47
+ },
+ {
+  "id": "g4-23",
+  "title": "Boss: The Void guardian",
+  "type": "boss",
+  "stage": 4,
+  "allowed": "fjdksla;ghrueiwoqptyvmc,x.z/bn4738291056ASDFGHJKLQWERTYUIOPZXCVBNM'\":?!()[]{}-_=+\\|~`<>@#$%^&*",
+  "courseTarget": 80,
+  "target": 48
+ }
+]
