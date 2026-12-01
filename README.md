@@ -8,10 +8,23 @@ learn.
 
 ```
 npm install
-npm run serve
+npm run dev
 ```
 
-Then open http://127.0.0.1:4173.
+Then open http://127.0.0.1:5173.
+
+## Layout
+
+| Path                 | Content                                          |
+| -------------------- | ------------------------------------------------ |
+| `client/src/data/`   | Keyboard, words and stage definitions            |
+| `client/src/core/`   | Levels, text generation, statistics, saved state |
+| `client/src/game/`   | Game engine and the running game                 |
+| `client/src/render/` | Canvas drawing                                   |
+| `client/src/ui/`     | Menu screens and keyboard input                  |
+| `tests/`             | Unit and end-to-end tests                        |
+
+The original single-file game is kept under the tag `v0-original`.
 
 ## Development
 
