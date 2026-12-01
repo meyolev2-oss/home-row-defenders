@@ -32,17 +32,19 @@ npx playwright install chromium firefox
 
 ## Checks
 
-| When         | What runs                                                                    |
-| ------------ | ---------------------------------------------------------------------------- |
-| Commit       | Secret scan, lint and format check of staged files                           |
-| Push         | Protected-branch guard, lint, format, Chromium tests                         |
-| Pull request | Lint, format, Chromium and Firefox tests, `npm audit`, CodeQL, branch policy |
+| When         | What runs                                                                  |
+| ------------ | -------------------------------------------------------------------------- |
+| Commit       | Secret scan, lint and format check of staged files                         |
+| Push         | Protected-branch guard, lint, format, unit tests with coverage             |
+| Pull request | Lint, format, unit tests, build, Chromium and Firefox tests, audit, CodeQL |
 
 Run everything locally with `npm run check`.
 
 ## Tests
 
-`tests/e2e` holds characterization tests of the game. Snapshots in `tests/e2e/__snapshots__`
+`tests/unit` covers `core/` and `game/` and must keep at least 80% coverage. Integration of the
+whole game is tested in `tests/e2e` against the production build: characterization tests pin
+its behavior. Snapshots in `tests/e2e/__snapshots__`
 record what the game generates for a fixed random seed. Update them
 (`npx playwright test --update-snapshots`) only when a change in behavior is intended, and explain
 it in the pull request.

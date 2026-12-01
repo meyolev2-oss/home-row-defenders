@@ -19,9 +19,8 @@ export default defineConfig({
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
   ],
   webServer: {
-    command: 'npm run serve',
+    command: 'npm run build && npm run preview',
     url: `http://127.0.0.1:${PORT}`,
     reuseExistingServer: !process.env.CI,
-    env: { PORT: String(PORT) },
   },
 });

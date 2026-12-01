@@ -28,6 +28,17 @@ jobs:
       - run: npm run lint
       - run: npm run format:check
 
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:coverage
+
   e2e:
     runs-on: ubuntu-latest
     strategy:
@@ -80,7 +91,7 @@ jobs:
   # The single status check the branch rulesets require.
   ci-ok:
     if: always()
-    needs: [lint, e2e, audit, branch-policy]
+    needs: [lint, unit, e2e, audit, branch-policy]
     runs-on: ubuntu-latest
     steps:
       - name: Fail unless every job passed

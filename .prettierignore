@@ -8,5 +8,3 @@ tests/e2e/__snapshots__/
 .claude/
 Home-Row-Defenders-Installer/
 
-# Original single-file game: left untouched until it is split into modules.
-home-row-defenders.html
